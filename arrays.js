@@ -1,0 +1,12 @@
+let studentNames = ["Alice", "Bob", "Charlie", "David", "Eva"];
+console.log("Student Names: ", studentNames);
+console.log("First Student: ", studentNames[0]);
+console.log("Last Student: ", studentNames[studentNames.length - 1]);   
+studentNames.push("Frank");
+console.log("Updated Student Names: ", studentNames);
+studentNames.pop();
+console.log("After Removing Last Student: ", studentNames);
+studentNames.shift();
+console.log("After Removing First Student: ", studentNames);
+studentNames.unshift("Grace");
+console.log("After Adding First Student: ", studentNames);       
